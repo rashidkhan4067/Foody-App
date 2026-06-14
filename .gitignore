@@ -77,6 +77,18 @@ wheels/
 .installed.cfg
 *.egg
 
+# Firebase & Security Files (NEVER commit credentials)
+google-services.json
+GoogleService-Info.plist
+firebase-config.json
+
+# Generated Documentation & PDFs
+*.pdf
+generate_pdf.py
+
+# Auto-generated files
+AGENTS.md
+
 # Misc
 *.log
 .cache
